@@ -140,6 +140,7 @@ color:#000000;
   color:#ffffff;
 }
 
+
 .order{
   width:600px;
 }
@@ -219,4 +220,48 @@ margin-bottom: 10px;
 }
 .complete-order-btn:hover {
   background-color: #0DAF7A;
+  transition: background-color 0.3s ease;
+  transform: translateY(4px);
+}
+
+/* payment section */
+.payment-section {
+  width:500px;
+  margin: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+#card-name, #card-number, #card-CVV {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+height: 71.30380249023438px;
+opacity: 1;
+top: 426.32px;
+left: 61.22px;
+border-width: 1.3px;
+border-radius: 3.89px;
+
+}
+/* .pay-btn{
+width: 475.911376953125px;
+height: 71.30380249023438px;
+angle: 0 deg;
+opacity: 1;
+top: 733.09px;
+left: 61.22px;
+border-radius: 3.89px;
+
+} */
+
+.order-complete {
+  width: 500px;
+  margin: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  text-align: center;
 }

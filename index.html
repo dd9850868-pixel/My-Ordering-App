@@ -4,7 +4,7 @@
     </head>
     <body>
       <header>
-        <h1> Jimmy's Diner</h1>
+        <h1> Yhinds's Diner</h1>
         <h2> The best burgers and pizzas in town.</h2>
       </header>
       <section>
@@ -18,9 +18,19 @@
           </div>
           <div>
             <!-- Payment -->
-             <div class="payment-section" id="payment-section">
-             </div>
+             <form class="payment-section" id="payment-section" hidden>
+              <h3>Enter your card details</h3>
+              <input type="text" id="card-name" placeholder="Enter your name" required/>
+                  <input type="text" id="card-number" placeholder="Enter your card number"  required maxlength="11" minlength="11" />
+                  <input type="text" id="card-CVV" placeholder="Enter your CVV"  required maxlength="3" minlength="3" />
+              <button class="complete-order-btn" id="pay-button" type="submit"> Pay </button>
+             </form>
           </div>
+          <!-- Order complete -->
+           <div class="order-complete" id="order-complete" hidden>
+            <h3>Thank you for your order!</h3>
+            <p>Your order is being prepared and will be ready soon.</p>
+           </div> 
       </section>
 	<script src="index.js" type="module"></script>
     </body>
