@@ -1,6 +1,12 @@
-body {
-    margin: 0;
+#main {
+ 
     position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+
 } 
 header {
 background-image: url('images/headerBG.jpg');
